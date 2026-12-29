@@ -1,3 +1,10 @@
+# Credits
+
+This repository is a fork of [miguelgrinberg/microblog](https://github.com/miguelgrinberg/microblog). The original work is by its authors and is used under the licence below.
+
+## Licence (originally `LICENSE`)
+
+```text
 The MIT License (MIT)
 
 Copyright (c) 2017 Miguel Grinberg
@@ -18,4 +25,4 @@ FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
 COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
 IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
 CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
-
+```
